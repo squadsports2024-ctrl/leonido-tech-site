@@ -1,0 +1,22 @@
+<svg width="59" height="39" viewBox="0 0 59 39" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="59" height="39" fill="#F7F7F8"/>
+<g id="Home Page" clip-path="url(#clip0_0_1)">
+<rect width="1900" height="5479" transform="translate(-1465 -5394)" fill="white"/>
+<g id="Footer">
+<rect width="1900" height="125" transform="translate(-1465 -40)" fill="#111940"/>
+<g id="Bottom">
+<g id="Group 103">
+<g id="Group 97">
+<path id="Vector" d="M58.98 33.5011C58.98 36.486 55.3135 38.9045 50.7884 38.9045H8.19167C3.66823 38.9045 0 36.486 0 33.5011V5.40341C0 2.41857 3.66823 0 8.19167 0H50.7884C55.3135 0 58.98 2.41857 58.98 5.40341V33.5011Z" fill="#EB4747"/>
+<path id="Vector_2" d="M37.8167 18.372H32.2988V32.4208H24.1071V18.372H19.1921V14.0493H24.1071V11.4448C24.1104 7.65379 26.4975 5.40381 33.2687 5.40381H38.8522V9.72653H35.1053C32.4692 9.72653 32.2988 10.3749 32.2988 11.5885V14.0493H38.8522L37.8167 18.372Z" fill="white"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_1">
+<rect width="1900" height="5479" fill="white" transform="translate(-1465 -5394)"/>
+</clipPath>
+</defs>
+</svg>
